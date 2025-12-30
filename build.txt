@@ -1,0 +1,3 @@
+displayName = QoL for AFK farming
+author = Nytrock
+version = 0.1
